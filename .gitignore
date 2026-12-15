@@ -1,2 +1,70 @@
 *.agdai
 **/MAlonzo/**
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>日本のすごいところ</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      line-height: 1.8;
+      color: #333;
+      margin: 0;
+      padding: 0;
+      background-color: #f7f9fa;
+    }
+    header {
+      background: #c93a40;
+      color: white;
+      text-align: center;
+      padding: 40px 20px;
+    }
+    .container {
+      max-width: 800px;
+      margin: 30px auto;
+      padding: 0 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 8px;
+      padding: 24px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.06);
+    }
+    h2 {
+      color: #c93a40;
+      margin-top: 0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>日本のここがすごい！</h1>
+    <p>世界に誇る日本の魅力と強み</p>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <h2>1. 治安の良さと街の清潔さ</h2>
+      <p>夜間に一人で歩ける安全性や、落とし物が高確率で手元に戻る信頼関係は世界でもトップクラス。街中にゴミ箱が少なくてもポイ捨てが少ない清潔さも驚かれます。</p>
+    </div>
+
+    <div class="card">
+      <h2>2. 正確すぎる公共交通機関</h2>
+      <p>新幹線をはじめとする鉄道の定時運行率は驚異的。秒単位で運行管理され、万一遅延しても理由が明示されるなど、移動の安心感が非常に高いです。</p>
+    </div>
+
+    <div class="card">
+      <h2>3. 多様でハイレベルな食文化</h2>
+      <p>無形文化遺産にも登録された和食をはじめ、素材の鮮度へのこだわりや季節感、さらに世界各国の料理を日本独自に進化させる探究心の高さが魅力です。</p>
+    </div>
+
+    <div class="card">
+      <h2>4. 伝統と先端技術の調和</h2>
+      <p>数百年続く神社仏閣や伝統工芸を守りながら、ロボット技術やアニメ・ゲームといった最先端カルチャーを融合・共存させています。</p>
+    </div>
+  </div>
+</body>
+</html>
